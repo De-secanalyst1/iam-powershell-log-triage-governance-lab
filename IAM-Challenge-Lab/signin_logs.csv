@@ -1,0 +1,9 @@
+Timestamp,UserPrincipalName,IPAddress,Location,ClientApp,Status,FailureReason,RiskLevel
+2026-12-30T01:10:05Z,l.garcia@jpmclab.com,112.198.50.12,Manila PH,Browser,Success,None,Low
+2026-12-30T01:14:22Z,r.mendoza@jpmclab.com,180.191.44.9,Makati PH,Mobile Apps,Success,None,Low
+2026-12-30T01:18:01Z,k.villanueva@jpmclab.com,91.240.118.42,Bucharest RO,POP3,Failure,InvalidPassword,High
+2026-12-30T01:18:06Z,k.villanueva@jpmclab.com,91.240.118.42,Bucharest RO,POP3,Failure,InvalidPassword,High
+2026-12-30T01:18:11Z,k.villanueva@jpmclab.com,91.240.118.42,Bucharest RO,POP3,Success,None,High
+2026-12-30T01:21:40Z,k.villanueva@jpmclab.com,112.201.90.33,Taguig PH,Browser,Success,None,Low
+2026-12-30T01:35:19Z,d.tan@jpmclab.com,103.14.62.18,Cebu PH,Browser,Failure,MFARequired,Medium
+2026-12-30T01:42:50Z,b.reyes@jpmclab.com,185.220.101.77,Amsterdam NL,SMTP,Success,None,High

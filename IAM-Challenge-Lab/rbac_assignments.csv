@@ -1,0 +1,6 @@
+UserPrincipalName,Department,JobTitle,AssignedRole,AssignmentType,LastSignInDaysAgo
+l.garcia@jpmclab.com,Customer Operations,Account Specialist,User Administrator,Permanent,2
+r.mendoza@jpmclab.com,IT Security,IAM Analyst,Privileged Role Administrator,Eligible,1
+k.villanueva@jpmclab.com,Finance,Accounts Payable Clerk,Global Administrator,Permanent,0
+d.tan@jpmclab.com,IT Support,Helpdesk Technician,Helpdesk Administrator,Eligible,4
+b.reyes@jpmclab.com,Engineering,Former Contractor,Global Administrator,Permanent,114

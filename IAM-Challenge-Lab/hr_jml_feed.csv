@@ -1,0 +1,5 @@
+EmployeeID,UserPrincipalName,Department,Action,TargetGroup
+EMP101,n.santos@jpmclab.com,Cyber Defense,Joiner,SG-SOC-Analysts
+EMP102,r.mendoza@jpmclab.com,IT Security,Mover,SG-IAM-Engineers
+EMP103,b.reyes@jpmclab.com,Engineering,Leaver,ALL_GROUPS
+EMP104,c.delacruz@jpmclab.com,Risk Management,Joiner,SG-Risk-Auditors
